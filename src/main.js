@@ -19,6 +19,7 @@ function stopTimer() {
     clearTimeout(timerId);
     timerWidthScale = 99;
     document.querySelector(".play_time_line").style.width = `${timerWidthScale}%`;
+    document.querySelector("#play_button").textContent = "PLAY";
 }
 
 function updateTimer() {
@@ -38,7 +39,6 @@ function timerEvent(event) {
         event.target.textContent = "STOP";
         setTimer();
     } else {
-        event.target.textContent = "PLAY";
         stopTimer();
     }
 }
